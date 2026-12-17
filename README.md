@@ -29,13 +29,6 @@ i like **programming**, **ricing**, **anime**, **working with AI**, **vibe codin
    ricing  •  programming  •  anime  -  1C1E20 • 0A84FF
 ```
 
-### setups
-
-| machine | os | notes |
-|:---|:---|:---|
-| **M1 MacBook Air** | Asahi Arch | 2560×1600@60 @1.6 · Hyprland 1.6 · Quickshell Big Sur · Liquid Glass |
-| **Xeon 2699v3 + RTX 3080** | Arch | same dot-files, gaming + compile box · `arch-m1-mac` |
-
 ```ascii
 ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣾⣿⣿⣿⣿⣷⢸⣿⣿⡜⢯⣷⡌⡻⣿⣿⣿⣆⢈⠻⠿⢿⣿⣿⣿⣿⣿⣿⣷⣦⣤⣀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
 ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⡁⢳⣿⣿⣿⣿⣿⣿⡜⣿⣿⣧⢀⢻⣷⠰⠈⢿⣿⣿⣧⢣⠉⠑⠪⢙⠿⠿⠿⠿⠿⠿⠿⠋⠁⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
